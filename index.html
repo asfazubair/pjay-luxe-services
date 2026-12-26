@@ -48,6 +48,9 @@
       overflow: hidden;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
       transition: transform 0.3s;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
 
     .card:hover {
@@ -62,6 +65,9 @@
 
     .card-content {
       padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
     }
 
     .card h3 {
@@ -86,6 +92,7 @@
       border-radius: 6px;
       font-weight: bold;
       transition: background 0.3s;
+      margin-top: auto;
     }
 
     .cta:hover {
@@ -120,7 +127,7 @@
       </div>
 
       <div class="card">
-        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400" alt="3D flooring design">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="3D flooring design">
         <div class="card-content">
           <h3>3D Flooring Designs</h3>
           <p>Modern 3D flooring solutions that add style and durability to any space.</p>
