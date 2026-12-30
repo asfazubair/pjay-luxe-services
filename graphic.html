@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design - PJAY LUXE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #0a2540;
+    }
+    .page {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      text-align: center;
+    }
+    h1 {
+      color: #0a2540;
+      font-size: 2.4rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 20px 0;
+    }
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #d4af37;
+      color: #0a2540;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Graphic Design & Creative Solutions</h1>
+    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600" alt="Graphic design">
+    <p>We create logos, branding, flyers, posters, and social media designs that make your business look professional and stand out.</p>
+    <p>Clean and modern designs that match your brand.</p>
+    <a href="#contact" class="btn">Get a Quote</a>
+  </div>
+  <script>
+  document.querySelector('.btn').addEventListener('click', function(e) {
+    e.preventDefault();
+    alert('Thank you! We will contact you soon for your quote.');
+  });
+</script>
+</body>
+</html>
