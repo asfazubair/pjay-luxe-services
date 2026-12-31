@@ -99,14 +99,15 @@
       background-color: #c49a2c;
     }
 
-    @media (max-width: 600px) {
-      .services h2 {
-        font-size: 1.8rem;
-      }
-      .card img {
-        height: 140px;
-      }
-    }
+    @media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .card img {
+    height: 180px;
+  }
+}
   </style>
 </head>
 <body>
